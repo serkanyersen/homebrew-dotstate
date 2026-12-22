@@ -1,7 +1,7 @@
 class Dotstate < Formula
   desc "Modern, secure, and user-friendly dotfile manager built with Rust"
   homepage "https://github.com/serkanyersen/dotstate"
-  # Explicit, because Homebrew misreads the version from the archive names ("64-apple-darwin")
+  # Explicit, because Homebrew misreads the version from the x86_64 archive name ("64-apple-darwin")
   version "0.4.1"
   license "MIT"
   # Installs from before the explicit version count as older
